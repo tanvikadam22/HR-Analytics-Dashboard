@@ -53,7 +53,4 @@ This dashboard helps HR departments make better decisions using data visualizati
 This project demonstrates how Power BI can be used to transform HR data into meaningful insights. The dashboard helps organizations understand workforce trends and make better HR decisions.
 
 ---
-
-**Created by:** Tanvi Kadam
-
 **Project:** HR Analytics Dashboard using Power BI
